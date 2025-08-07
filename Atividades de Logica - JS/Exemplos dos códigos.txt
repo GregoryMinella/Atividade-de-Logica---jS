@@ -1,0 +1,74 @@
+
+ <script defer src="./Javascript2/script2.js"></script>
+
+/*
+
+let nome = prompt("Por favor, Informe o seu Nome:");
+let idade = prompt("Por favor, Informe sua Idade:");
+let time = prompt("Por Favor informe seu time:");
+let musica = prompt("Por favor, Me diga o Seu Gosto Musical:");
+
+// alert("seu nome é " + nome + " vc tem possui " + idade + " Anos, torce para o " + time + " e gosta de " + musica);
+
+alert (`seu nome é ${nome} e vc tem ${idade} anos o seu time é ${time} e o seu gosto musical é ${musica}`);
+
+*/
+
+// const n1 = parseInt( prompt("Infome O N1"));
+// const n2 = parseInt( prompt("Infome O N2"));
+
+// if(n1 > n2) {
+//     alert ("N1 é o Maior ")
+// } else {
+//     alert ("N2 é o maior")
+// }
+
+const nota = parseFloat( prompt("informe a nota do aluno: "))
+
+if(nota < 5){
+
+    alert ("reprovado")
+
+} else if (nota > 6.9){
+
+    alert("Aprovado")
+
+} else{
+
+    alert("Recuperação")
+}
+-------------------------------------------------------------------
+/*
+let idade = parseInt( prompt("Quantos anos vc tem ?: "))
+
+if (idade >= 18)
+{
+    alert ("Votação Obrigatoria")
+}
+else if (idade < 16)
+{
+    alert ("Vc não pode Votar")
+}
+else
+{
+    alert ("Votação para vc é opicional")
+}
+
+*/
+
+/*
+
+let salariobruto = parseFloat( prompt("Qual o seu Salário ? :"))
+
+let desconto = parseFloat(prompt("Informe a Quantidae do desconto: "))
+
+let calculo = salariobruto * desconto / 100;
+
+let salarioliquido = salariobruto - calculo
+
+alert (`seu desconto é: ${calculo}`)
+
+alert (`Seu salario Liquido é : ${salarioliquido}`)
+
+*/
+
